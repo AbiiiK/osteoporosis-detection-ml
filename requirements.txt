@@ -1,0 +1,11 @@
+# Tested on Google Colab (Python 3.12, Tesla T4 GPU)
+torch
+torchvision
+albumentations
+opencv-python
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+joblib
